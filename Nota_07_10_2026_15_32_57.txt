@@ -1,0 +1,104 @@
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = ""
+    getgenv().SettingFarm ={
+        ["Hide UI"] = false,
+        ["Fast Attack BF"] = true,
+        ["Attack M1 Fruits"] = true,
+        ["Exit When Full Items"] = false, 
+        ["Reset Teleport"] = {
+            ["Enabled"] = false,
+            ["Delay Reset"] = 3,
+            ["Item Dont Reset"] = {
+                ["Fruit"] = {
+                    ["Enabled"] = true,
+                    ["All Fruit"] = true, 
+                    ["Select Fruit"] = {
+                        ["Enabled"] = false,
+                        ["Fruit"] = {},
+                    },
+                },
+            },
+        },
+        ["White Screen"] = false,
+        ["Black Screen"] = false,
+        ["Clean Map"] = false,
+        ["Lock Fps"] = {
+            ["Enabled"] = true,
+            ["FPS"] = 67,
+        },
+        ["Get Items"] = {
+            ["Saber"] = true,
+            ["Godhuman"] =  true,
+            ["Skull Guitar"] = true,
+            ["Mirror Fractal"] = true,
+            ["Cursed Dual Katana"] = true,
+            ["True Triple Katana"] = true, -- Added
+            ["Upgrade Race V2-V3"] = true,
+            ["Auto Pull Lever"] = true,
+            ["Shark Anchor"] = true,
+        },
+        ["Get Rare Items"] = {
+            ["Rengoku"] = true,
+            ["Dragon Trident"] = true, 
+            ["Pole (1st Form)"] = true, 
+            ["Gravity Blade"]  = true,
+            ["Dark Blade"] = false, -- It exiges GamePass (1200 robux bruh)
+            ["Midnight Blade"] = true, -- Added
+            ["Tushita"] = true,
+            ["Shisui"] = true, -- Added
+            ["Saddi"] = true,  -- Added
+            ["Wando"] = true,  -- Added
+        },
+        ["AUTO BUY"] = {
+            ["Buy All Sword"] = true,
+            ["Buy All Gun"] = true,
+            ["Sword Legendary"] = true, --  Added, it will force the script to buy the legendary swords (Shisui, Saddi, Wando
+            ["Buy Legendary Haki"] = true, -- Added
+          },
+        ["Farm Fragments"] = {
+            ["Enabled"]  = true,
+            ["Fragment"] = 150000,
+        },
+        ["Auto Chat New"] = {
+            ["Enabled"] = true, 
+            ["Text"] = "aura.",
+            ["Delay"] = 240, 
+        },
+        ["Auto Summon Rip Indra"] = true,
+        ["Select Hop"] = { 
+            ["Hop Server If Have Player Near"] = true, 
+            ["Hop Find Rip Indra Get Valkyrie Helm or Get Tushita"] = true, 
+            ["Hop Find Dough King Get Mirror Fractal"] = true,
+            ["Hop Find Raids Castle [CDK]"] = true,
+            ["Hop Find Cake Queen [CDK]"] = true,
+            ["Hop Find Soul Reaper [CDK]"] = true,
+            ["Hop Find Darkbeard [SG]"] = true,
+            ["Hop Find Mirage [ Pull Lever ]"] = true,
+            ["Hop Legendary Sword Dealer"] = true, -- Added, only if BNNC source support this
+        },
+        ["Farm Mastery"] = {
+            ["Melee"] = true,  
+            ["Sword"] = true,
+            ["Gun"] = true, -- Added
+        },
+        ["Buy Haki"] = {
+            ["Enhancement"] = true,
+            ["Skyjump"] = true,
+            ["Flash Step"] = true,
+            ["Observation"] = true,
+            ["Observation V2"] = true, -- Added
+        },
+        ["Sniper Fruit Shop"] = {
+            ["Enabled"] = true, 
+            ["Fruit"] = {"Leopard-Leopard","Kitsune-Kitsune","Dragon-Dragon","Yeti-Yeti","Gas-Gas","Dough-Dough"},
+        },
+        ["Lock Fruit"] = {},
+        ["Webhook"] = {
+            ["Enabled"] = false,
+            ["WebhookUrl"] = "",
+        }
+    }
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaCat-kaitunBF.lua"))()
+pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-AnhTuansitink/NatAov-Hub/refs/heads/main/GoodConfigBananaKaitun.lua"))()
+end)
